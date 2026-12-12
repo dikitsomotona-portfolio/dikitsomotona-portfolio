@@ -76,7 +76,7 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 - **Tools & Technologies:** Python, Object-Oriented Programming
 - **Overview:** Developed a student grading system with record management, validation, searching and sorting functionality.
-- **Repository:** [View Repository](REPOSITORY-LINK)
+- **Repository:** [View Repository](https://github.com/dikitsomotona-portfolio/Dikitso_Motona_Grading_System%20.py)
 
 ---
 
