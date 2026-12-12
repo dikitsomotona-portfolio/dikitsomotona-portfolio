@@ -52,7 +52,7 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 - **Tools & Technologies:** Python, Pandas, NumPy, Matplotlib
 - **Overview:** Analysed grocery purchasing patterns to explore customer behaviour and product relationships.
-- **Repository:** [View Repository](REPOSITORY-LINK)
+- **Repository:** [View Repository](https://github.com/dikitsomotona-portfolio/instacart-market-basket-analysis?utm_source=chatgpt.com)
 
 ---
 
