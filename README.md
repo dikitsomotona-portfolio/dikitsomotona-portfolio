@@ -34,27 +34,67 @@ Through academic work and independent projects, I am developing my skills in dat
 - GitHub
 
 ---
-
 ## 📂 Projects
 
-### Academic Assignments
+### 🎓 Academic Assignments
 
 Projects developed as part of my Business Intelligence and Data Analytics programme.
 
-| Project | Technologies | Overview |
-|---|---|---|
-| HR Analytics Dashboard | Power BI, Power Query | Workforce analysis and interactive HR reporting. |
-| Instacart Market Basket Analysis | Python, Pandas, NumPy | Grocery purchasing patterns and product relationships. |
-| Retail Data Warehouse | Oracle SQL, ETL | Retail data integration, staging and star-schema modelling. |
-| Elite University Database | Oracle SQL, PL/SQL | Relational database design and procedural functionality. |
-| Python Student Grading System | Python, OOP | Student records, grading, validation and search functionality. |
-| Speak Up Botswana | HTML, CSS, JavaScript, Bootstrap | Responsive GBV awareness and support website. |
+**1. HR Analytics Dashboard**
 
-### Personal Projects
+- **Tools & Technologies:** Power BI, Power Query
+- **Overview:** Developed an interactive dashboard to analyse workforce data and present HR insights.
+- **Repository:** [View Repository](REPOSITORY-LINK)
 
-Independent projects exploring practical applications of data analytics, business intelligence and technology.
+---
+
+**2. Instacart Market Basket Analysis**
+
+- **Tools & Technologies:** Python, Pandas, NumPy, Matplotlib
+- **Overview:** Analysed grocery purchasing patterns to explore customer behaviour and product relationships.
+- **Repository:** [View Repository](REPOSITORY-LINK)
+
+---
+
+**3. Retail Data Warehouse**
+
+- **Tools & Technologies:** Oracle SQL, ETL, Data Warehousing
+- **Overview:** Designed a retail data warehouse involving data staging, ETL processes and star-schema modelling.
+- **Repository:** [View Repository](REPOSITORY-LINK)
+
+---
+
+**4. Elite University Database**
+
+- **Tools & Technologies:** Oracle SQL, PL/SQL
+- **Overview:** Designed a relational university database with constraints and procedural database functionality.
+- **Repository:** [View Repository](REPOSITORY-LINK)
+
+---
+
+**5. Python Student Grading System**
+
+- **Tools & Technologies:** Python, Object-Oriented Programming
+- **Overview:** Developed a student grading system with record management, validation, searching and sorting functionality.
+- **Repository:** [View Repository](REPOSITORY-LINK)
+
+---
+
+**6. Speak Up Botswana**
+
+- **Tools & Technologies:** HTML5, CSS3, JavaScript, Bootstrap
+- **Overview:** Developed a website focused on gender-based violence awareness and support.
+- **Repository:** [View Repository](REPOSITORY-LINK)
+
+---
+
+### 🚀 Personal Projects
+
+Independent projects focused on applying data analytics, business intelligence and technology to practical problems.
 
 *Projects will be added as they are developed and documented.*
+
+
 
 ---
 
@@ -83,7 +123,7 @@ My approach to working with data involves:
 
 ---
 
-## 🤝 Let's Connect
+## 📧 Let's Connect
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dikitso-motona-739357327/)
 - **Email:** [dkmotona@gmail.com](mailto:dkmotona@gmail.com)
