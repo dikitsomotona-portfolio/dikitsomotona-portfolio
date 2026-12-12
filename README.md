@@ -1,40 +1,37 @@
 # Dikitso Motona
-### Business Intelligence & Data Analytics | Aspiring Financial Data Analyst
 
-I am a third-year **Business Intelligence and Data Analytics** student at Botswana Accountancy College, interested in using data and technology to solve business problems and support informed decision-making.
+### Business Intelligence & Data Analytics | Aspiring Financial Crime Analyst
 
-My interests span Business Intelligence, Data Analytics, Data Engineering and Financial Analytics. I enjoy exploring how raw data can be transformed into meaningful insights through data preparation, analysis, database management and visualisation.
+I am a third-year **Business Intelligence and Data Analytics** student at Botswana Accountancy College, interested in applying data and technology to financial crime detection and investigation.
 
-I am continuously developing my technical skills through academic work and independent projects, with a focus on practical applications of data in real-world business environments.
+My interests lie in **financial crime analysis, fraud detection, anti-money laundering (AML) and financial intelligence**. I am particularly interested in using data to identify suspicious patterns, trace financial transactions and uncover activities associated with financial crime.
+
+Through academic work and independent projects, I am developing my skills in data analysis, database management, business intelligence and data visualisation, with the goal of applying these capabilities to real-world financial crime detection and investigative challenges.
 
 ---
 
 ## 🛠️ Technical Toolkit
 
 **Programming & Data Analysis**
+- Python
+- Pandas
+- NumPy
+- Matplotlib
 
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=2EA043)
-![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=2EA043)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=2EA043)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=python&logoColor=2EA043)
-
-**Business Intelligence & Visualisation**
-
-![Power BI](https://img.shields.io/badge/Power_BI-0D1117?style=flat-square&logo=powerbi&logoColor=2EA043)
-![Excel](https://img.shields.io/badge/Excel-0D1117?style=flat-square&logo=microsoftexcel&logoColor=2EA043)
-![Power Query](https://img.shields.io/badge/Power_Query-0D1117?style=flat-square&logo=microsoftpowerbi&logoColor=2EA043)
+**Business Intelligence & Data Visualisation**
+- Power BI
+- Microsoft Excel
+- Power Query
 
 **Databases & Data Engineering**
-
-![Oracle](https://img.shields.io/badge/Oracle_SQL-0D1117?style=flat-square&logo=oracle&logoColor=2EA043)
-![PLSQL](https://img.shields.io/badge/PL%2FSQL-0D1117?style=flat-square&logo=oracle&logoColor=2EA043)
+- Oracle SQL
+- PL/SQL
 
 **Web Development & Version Control**
-
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=2EA043)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=2EA043)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=2EA043)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=2EA043)
+- HTML5
+- CSS3
+- JavaScript
+- GitHub
 
 ---
 
@@ -77,27 +74,16 @@ My approach to working with data involves:
 
 ## 🎯 Areas of Interest
 
-- Business Intelligence & Reporting
-- Data Analytics & Visualisation
-- Data Engineering & Warehousing
-- Financial Analytics
-- Operational Analytics
-- Predictive Analytics
-
----
-
-## 📚 Currently Developing
-
-- Advanced SQL and database management
-- Power BI, DAX and dashboard development
-- Tableau and data visualisation
-- Python for advanced data analysis
-- ETL and data engineering workflows
+- Financial Crime Analysis
+- Fraud Detection & Prevention
+- Anti-Money Laundering (AML)
+- Financial Intelligence & Investigation
+- Transaction Analysis
+- Business Intelligence & Data Analytics
 
 ---
 
 ## 🤝 Let's Connect
 
-I am interested in learning, collaborating and exploring opportunities to apply data analytics and technology to real-world challenges.
-
-[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](YOUR_GITHUB_PROFILE_URL)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dikitso-motona-739357327/)
+- **Email:** [dkmotona@gmail.com](mailto:dkmotona@gmail.com)
