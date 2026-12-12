@@ -84,7 +84,7 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 - **Tools & Technologies:** HTML5, CSS3, JavaScript, Bootstrap
 - **Overview:** Developed a website focused on gender-based violence awareness and support.
-- **Repository:** [View Repository](REPOSITORY-LINK)
+- **Repository:** [View Repository](https://github.com/dikitsomotona-portfolio/speak-up-botswana-website)
 
 ---
 
