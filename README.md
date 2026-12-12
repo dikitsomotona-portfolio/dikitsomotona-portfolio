@@ -60,7 +60,7 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 - **Tools & Technologies:** Oracle SQL, ETL, Data Warehousing
 - **Overview:** Designed a retail data warehouse involving data staging, ETL processes and star-schema modelling.
-- **Repository:** [View Repository](REPOSITORY-LINK)
+- **Repository:** [View Repository](https://github.com/dikitsomotona-portfolio/retail-data-warehouse)
 
 ---
 
