@@ -68,7 +68,7 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 - **Tools & Technologies:** Oracle SQL, PL/SQL
 - **Overview:** Designed a relational university database with constraints and procedural database functionality.
-- **Repository:** [View Repository](REPOSITORY-LINK)
+- **Repository:** [View Repository](ttps://github.com/dikitsomotona-portfolio/elite-university-database)
 
 ---
 
