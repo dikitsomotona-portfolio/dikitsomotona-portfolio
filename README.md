@@ -2,7 +2,7 @@
 
 I am a third-year **BSc Business Intelligence and Data Analytics** student at Botswana Accountancy College, with an interest in using data, technology and analytical solutions to solve business problems and support informed decision-making.
 
-Through my academic studies and practical projects, I have developed experience in **data analysis, data visualisation, database development, data warehousing and web development**. I have worked with different datasets, developed interactive dashboards, designed and implemented relational databases, and built web-based solutions.
+Through my academic studies and practical projects, I have developed experience in **data analysis, data visualisation, database development, data warehousing and web development**. I have worked with different datasets, developed interactive dashboards, designed and implemented relational databases and built web-based solutions.
 
 **Academic Areas**
 
@@ -118,12 +118,13 @@ My approach to working with data involves:
 
 ## 🎯 Areas of Interest
 
-- Financial Crime Analysis
-- Fraud Detection & Prevention
-- Anti-Money Laundering (AML)
-- Financial Intelligence & Investigation
-- Transaction Analysis
 - Business Intelligence & Data Analytics
+- Data Engineering & Management
+- Database Development & Administration
+- Data Visualisation & Reporting
+- Business Process Improvement
+- Data-Driven Decision-Making
+- Information Systems & Technology
 
 ---
 
