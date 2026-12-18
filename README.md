@@ -4,14 +4,6 @@ I am a third-year **BSc Business Intelligence and Data Analytics** student at Bo
 
 Through my academic studies and practical projects, I have developed experience in **data analysis, data visualisation, database development, data warehousing and web development**. I have worked with different datasets, developed interactive dashboards, designed and implemented relational databases, and built web-based solutions.
 
-**Technical Skills & Tools**
-
-- **Data Analysis & Programming:** Python, Pandas, NumPy
-- **Business Intelligence & Visualisation:** Power BI, Excel, Power Query
-- **Database Development:** Oracle SQL, PL/SQL, Database Design and Development
-- **Web Development:** HTML5, CSS3, JavaScript
-- **Other Tools:** Git and GitHub
-
 **Academic Areas**
 
 My coursework includes Data Analytics, Advanced Data Analytics, Business Intelligence, Database Design and Development, Data Warehousing, Big Data Analytics, Python Programming, Computer-Related Mathematics and Statistics, and Information Systems.
