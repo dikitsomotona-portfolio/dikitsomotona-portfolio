@@ -92,16 +92,6 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 ---
 
-### 🚀 Personal Projects
-
-Independent projects focused on applying data analytics, business intelligence and technology to practical problems.
-
-*Projects will be added as they are developed and documented.*
-
-
-
----
-
 ## 🔎 Analytical Approach
 
 My approach to working with data involves:
