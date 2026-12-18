@@ -44,7 +44,7 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 - **Tools & Technologies:** Power BI, Power Query
 - **Overview:** Developed an interactive dashboard to analyse workforce data and present HR insights.
-- **Repository:** [View Repository](REPOSITORY-LINK)
+- **Repository:** [View Repository](https://github.com/dikitsomotona-portfolio/hr-analytics-dashboard)
 
 ---
 
