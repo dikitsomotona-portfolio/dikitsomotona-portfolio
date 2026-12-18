@@ -1,12 +1,24 @@
-# Dikitso Motona
+### Business Intelligence & Data Analytics Student
 
-### Business Intelligence & Data Analytics | Aspiring Financial Crime Analyst
+I am a third-year **BSc Business Intelligence and Data Analytics** student at Botswana Accountancy College, with an interest in using data, technology and analytical solutions to solve business problems and support informed decision-making.
 
-I am a third-year **Business Intelligence and Data Analytics** student at Botswana Accountancy College, interested in applying data and technology to financial crime detection and investigation.
+Through my academic studies and practical projects, I have developed experience in **data analysis, data visualisation, database development, data warehousing and web development**. I have worked with different datasets, developed interactive dashboards, designed and implemented relational databases, and built web-based solutions.
 
-My interests lie in **financial crime analysis, fraud detection, anti-money laundering (AML) and financial intelligence**. I am particularly interested in using data to identify suspicious patterns, trace financial transactions and uncover activities associated with financial crime.
+**Technical Skills & Tools**
 
-Through academic work and independent projects, I am developing my skills in data analysis, database management, business intelligence and data visualisation, with the goal of applying these capabilities to real-world financial crime detection and investigative challenges.
+- **Data Analysis & Programming:** Python, Pandas, NumPy
+- **Business Intelligence & Visualisation:** Power BI, Excel, Power Query
+- **Database Development:** Oracle SQL, PL/SQL, Database Design and Development
+- **Web Development:** HTML5, CSS3, JavaScript
+- **Other Tools:** Git and GitHub
+
+**Academic Areas**
+
+My coursework includes Data Analytics, Advanced Data Analytics, Business Intelligence, Database Design and Development, Data Warehousing, Big Data Analytics, Python Programming, Computer-Related Mathematics and Statistics, and Information Systems.
+
+I am continuously developing my technical and analytical capabilities, with an interest in applying data-driven solutions to improve business processes, uncover meaningful insights and create value across different industries.
+
+I am open to opportunities where I can apply my knowledge, gain practical industry experience and continue growing as a Business Intelligence and Data Analytics professional.
 
 ---
 
