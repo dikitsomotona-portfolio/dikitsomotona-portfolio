@@ -1,12 +1,10 @@
+# Dikitso Motona
+
 ### Business Intelligence & Data Analytics Student
 
 I am a third-year **BSc Business Intelligence and Data Analytics** student at Botswana Accountancy College, with an interest in using data, technology and analytical solutions to solve business problems and support informed decision-making.
 
 Through my academic studies and practical projects, I have developed experience in **data analysis, data visualisation, database development, data warehousing and web development**. I have worked with different datasets, developed interactive dashboards, designed and implemented relational databases and built web-based solutions.
-
-**Academic Areas**
-
-My coursework includes Data Analytics, Advanced Data Analytics, Business Intelligence, Database Design and Development, Data Warehousing, Big Data Analytics, Python Programming, Computer-Related Mathematics and Statistics, and Information Systems.
 
 I am continuously developing my technical and analytical capabilities, with an interest in applying data-driven solutions to improve business processes, uncover meaningful insights and create value across different industries.
 
@@ -14,30 +12,51 @@ I am open to opportunities where I can apply my knowledge, gain practical indust
 
 ---
 
+## 🎓 Academic Areas
+
+My coursework includes:
+
+- Data Analytics
+- Advanced Data Analytics
+- Business Intelligence
+- Database Design and Development
+- Data Warehousing
+- Big Data Analytics
+- Python Programming
+- Computer-Related Mathematics and Statistics
+- Information Systems
+
+---
+
 ## 🛠️ Technical Toolkit
 
 **Programming & Data Analysis**
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 
 **Business Intelligence & Data Visualisation**
+
 - Power BI
 - Microsoft Excel
 - Power Query
 
 **Databases & Data Engineering**
+
 - Oracle SQL
 - PL/SQL
 
 **Web Development & Version Control**
+
 - HTML5
 - CSS3
 - JavaScript
 - GitHub
 
 ---
+
 ## 📂 Projects
 
 ### 🎓 Academic Assignments
@@ -56,7 +75,7 @@ Projects developed as part of my Business Intelligence and Data Analytics progra
 
 - **Tools & Technologies:** Python, Pandas, NumPy, Matplotlib
 - **Overview:** Analysed grocery purchasing patterns to explore customer behaviour and product relationships.
-- **Repository:** [View Repository](https://github.com/dikitsomotona-portfolio/instacart-market-basket-analysis?utm_source=chatgpt.com)
+- **Repository:** [View Repository](https://github.com/dikitsomotona-portfolio/instacart-market-basket-analysis)
 
 ---
 
